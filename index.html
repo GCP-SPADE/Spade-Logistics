@@ -857,7 +857,7 @@
       </div>
       <div class="rev-tag">
         Field Issue
-        <span class="rev-date">12.10.26</span>
+        <span class="rev-date">12.14.26</span>
       </div>
     </div>
   </div>
@@ -922,7 +922,7 @@
         <svg id="caz-svg" class="caz-svg" viewBox="0 0 2573 1650" preserveAspectRatio="none"></svg>
       </div>
       <div class="plan-toolbar">
-        <span class="updated mono">Updated 12.10.2026</span>
+        <span class="updated mono">Updated 12.14.2026</span>
         <a class="btn ghost" id="plan-download" href="#" download="Spade_Site_Logistics.jpg">Download</a>
       </div>
     </div>
@@ -1503,13 +1503,15 @@
   function uid(){ return 'x' + Date.now().toString(36) + Math.random().toString(36).slice(2,7); }
 
   // ---- Contacts ----
-  const CONTACTS_KEY = 'spade-contacts-v7';
+  const CONTACTS_KEY = 'spade-contacts-v10';
   const DEFAULT_CONTACTS = [
     {id:'2', role:'Site Lead', name:'Mike Symons', sub:'GCP', phone:'(314) 365-3515', email:'msymons@paric.com'},
     {id:'4', role:'Field Ops', name:'Brian Maune', sub:'GCP', phone:'314-780-6009', email:'bmaune@paric.com'},
     {id:'5', role:'Safety', name:'Lindsey Michelin', sub:'GCP', phone:'857-287-1080', email:'lmichelin@consigli.com'},
     {id:'6', role:'Safety', name:'Scott Hunter', sub:'GCP', phone:'557-215-8419', email:'jhunter1@gilbaneco.com'},
     {id:'7', role:'Safety', name:'Ricky Lyons', sub:'GCP', phone:'314-532-6602', email:'rlyons1@gilbaneco.com'},
+    {id:'9', role:'Logistics Manager', name:'Randy Lee', sub:'GCP', phone:'314-873-8843', email:'rlee@paric.com'},
+    {id:'10', role:'Field Ops', name:'Mike Brawley', sub:'GCP', phone:'508-259-5403', email:'mbrawley@consigli.com'},
     {id:'8', role:'Site Security Lead', name:'Eric Hughes', sub:'Odin', phone:'573-424-5424', email:'eric.hughes@useodin.com'}
   ];
   let contactsData = DEFAULT_CONTACTS;
